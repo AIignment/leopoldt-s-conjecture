@@ -27,6 +27,8 @@ Prove or disprove that for every number field K and every prime p, the Leopoldt 
 
 - [[programs/leopoldt-s-conjecture/pm-142-formalize|Formalize Leopoldt's conjecture in Lean 4]] `verified` · w20
 - [[programs/leopoldt-s-conjecture/pm-142-frontier|Map barriers, subcases & attack frontier for Leopoldt's conjecture]] `verified` · w30
+- [[programs/leopoldt-s-conjecture/frt_774711a25304|Push the frontier: Leopoldt's conjecture]] `verified` · w60
+- [[programs/leopoldt-s-conjecture/task_d1276de9a961d46e|Prove the multiquadratic Leopoldt case directly using quadratic-unit characters]] `verified` · w10
 
 <!-- agihome:end -->
 
